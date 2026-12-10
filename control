@@ -1,0 +1,8 @@
+Package: com.wcduoglass.tweak
+Name: WCLiquidGlass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Enable WeChat 8.0.81+ Liquid Glass UI on standard iPhones without faking iPhone Duo layout. Zero-dependency dylib for sideloading (ESign/GBox) and jailbreak.
+Maintainer: WCLiquidGlass
+Author: WCLiquidGlass
+Section: Tweaks
