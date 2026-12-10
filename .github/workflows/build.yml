@@ -1,0 +1,24 @@
+name: Build WCLiquidGlass DEB
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build dylib and deb
+        run: bash build_deb.sh
+
+      - name: Upload WCLiquidGlass artifacts (.deb & .dylib)
+        uses: actions/upload-artifact@v4
+        with:
+          name: WCLiquidGlass-package
+          path: |
+            dist/WCLiquidGlass.dylib
+            dist/*.deb
